@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash -n /Users/gaebalai/cc-workspace/cc-obsidian-clippings/setup.sh)",
+      "Bash(bash -n /Users/gaebalai/cc-workspace/cc-obsidian-clippings/process-clippings.sh)",
+      "Bash(bash -n /Users/gaebalai/cc-workspace/cc-obsidian-clippings/config.example.sh)"
+    ]
+  }
+}
