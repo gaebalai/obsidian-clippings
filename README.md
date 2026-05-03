@@ -20,7 +20,7 @@ Claude AI 가 prompt.md 의 지시에 따라 판단·변환·저장
 ## 파일 구성
 
 ```
-cc-obsidian-clippings/
+obsidian-clippings/
 ├── config.example.sh    ← 설정 파일 템플릿 (이것을 복사하여 사용)
 ├── config.sh            ← 자신용 설정 파일 (.gitignore 로 제외)
 ├── prompt.example.md    ← 프롬프트 템플릿 (이것을 복사하여 사용)
